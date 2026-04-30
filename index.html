@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<style>
+	@font-face {
+	    font-family: 'Suit';
+	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Thin.woff2') format('woff2');
+	    font-weight: 100;
+	    font-display: swap;
+	}
+
+	@font-face {
+	    font-family: 'Suit';
+	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-ExtraLight.woff2') format('woff2');
+	    font-weight: 200;
+	    font-display: swap;
+	}
+
+	@font-face {
+	    font-family: 'Suit';
+	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Light.woff2') format('woff2');
+	    font-weight: 300;
+	    font-display: swap;
+	}
+
+	@font-face {
+	    font-family: 'Suit';
+	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Regular.woff2') format('woff2');
+	    font-weight: normal;
+	    font-display: swap;
+	}
+
+	@font-face {
+	    font-family: 'Suit';
+	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Medium.woff2') format('woff2');
+	    font-weight: 500;
+	    font-display: swap;
+	}
+
+	@font-face {
+	    font-family: 'Suit';
+	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-SemiBold.woff2') format('woff2');
+	    font-weight: 600;
+	    font-display: swap;
+	}
+
+	@font-face {
+	    font-family: 'Suit';
+	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Bold.woff2') format('woff2');
+	    font-weight: 700;
+	    font-display: swap;
+	}
+
+	@font-face {
+	    font-family: 'Suit';
+	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-ExtraBold.woff2') format('woff2');
+	    font-weight: 800;
+	    font-display: swap;
+	}
+
+	@font-face {
+	    font-family: 'Suit';
+	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Heavy.woff2') format('woff2');
+	    font-weight: 900;
+	    font-display: swap;
+	}
+		html{font-family: 'Suit';
+	    	font-weight: 500;
+	    	font-size: 17px;
+	    	line-height: 1.5;
+	    	word-break: keep-all;}
+		body,h1,h2,p,ul{margin: 0px;padding: 0px;}
+		section{background: #fff;padding: 160px 0px 100px;}
+		header{background: white; padding: 50px 0px 100px;}
+		h1{font-size: 5rem;font-weight: 700;line-height: 1.3;
+			margin: 50px 0px;}
+		h2{font-size: 2rem;font-weight: 800;line-height: 1.4;
+			margin: 20px 0px 30px;}
+		h3{font-size: 0.8rem;font-weight: 300;line-height: 1.4}
+		p{font-size: 1.1rem;font-weight: 500;line-height: 1.4;
+			margin: 20px 0px;}
+		.wrap{width: 1200px; margin: auto;position: relative;}
+		.title{font-weight: 600;font-size: 6rem;position: absolute;
+				color: #111; left: -200px;top: -200px;}
+
+		nav{background-color: rgba(255, 255, 255, 0.6);
+			backdrop-filter: blur(8px);   
+		    position: fixed;width: 100%;background:;
+			justify-content: center;padding: 0px;z-index: 100;}
+		.flex{display: flex;justify-content: space-between;
+			align-items: center;}
+		.logo{height: 45px;width: auto;vertical-align: middle;}
+		ul{list-style: none;padding: 10px 0px;}
+		image{width:100%;display: block;}
+		section .wrap img{
+		    display: block;
+		    margin: 0px auto;
+		    width: 60%;
+		    min-width: 280px;
+		}
+
+		nav ul li a{text-decoration: none;
+					display: block;
+					color: #111;
+					padding: 5px 20px}
+		nav ul li:not(:first-child) a{
+		    padding: 0px 16px;
+		    border-radius: 500px;
+		    transition: all 0.3s ease;
+		}
+
+		nav ul li:not(:first-child) a:hover{
+		    background: #111;
+		    color: white;
+		}
+
+		ul.flex button {
+	    background: none;
+	    border: none;
+	    cursor: pointer;
+	    font: inherit;         /* 폰트 크기/스타일을 주변 글씨와 맞춤 */
+	    color: inherit;   
+	    padding: 0px 16px;
+		border-radius: 999px;
+		transition: all 0.3s ease;
+		}
+		button{background: black;
+			border: none;
+			cursor: pointer;
+			font-family: 'Suit';
+			padding: 10px 20px;
+			color: whitesmoke;
+			display: block;
+			margin: 0 auto;
+			border-radius: 999px;
+			}
+
+		ul.flex button:hover{
+		    background: #111;
+		    color: white;
+		}
+		footer{
+		    padding: 60px 0 20px;
+		    color: white;
+		}
+
+		/* 위 영역 */
+		.footer-top{
+		    display: flex;
+		    justify-content: space-between;
+		    align-items: flex-start;
+		}
+
+		/* 왼쪽 */
+		.left h3{
+		    margin-top: 40px;}
+
+		/* 오른쪽 */
+		.right{
+		    text-align: right;
+		}
+
+		/* 메뉴 */
+		.menu{
+		    display: flex;
+		    justify-content: flex-end;
+		    gap: 40px;
+		    margin-bottom: 40px;
+		}
+
+		.menu a{
+		    color: white;
+		    text-decoration: none;
+		}
+
+		/* 아래 영역 */
+		.footer-bottom{
+		    display: flex;
+		    justify-content: space-between;
+		    border-top: 1px solid #444;
+		    margin-top: 60px;
+		    padding-top: 20px;
+		    color: #aaa;
+		}
+
+		.bg-closeup{background: url(1.png);background-size: cover;
+			background-attachment:}
+		.bg-geo{background: url(https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbThsZXNrdmFiY2Vib2kyaDRzMXpyenZjcjB0c2ZvOGJ6bXR2eW90ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0MYtKkFdVsaRN4J2/giphy.gif);
+			background-size: 500px;background-repeat: no-repeat; background-color: black;padding: 300px 0;
+			background-position: center;}
+		.bg-video{background: url(bp.mov);background-size: cover;}
+		.bg-black{background: black;}	
+		.font-white{color: whitesmoke;}
+		.left-spacing{padding-left: 200px;}
+		.right-spacing{padding-right: 200px;}
+		.center-spacing{padding: 0px 100px;text-align: center;}
+
+		.marquee-wrapper {
+		    width: 100%;
+		    overflow: hidden;
+		    white-space: nowrap;
+		    background: #fff;
+		    padding: 0px 0px 30px;
+		    /* 추가: 마우스 호버 시 멈춤 설정 연결 */
+		}
+
+		.marquee-group {
+		    display: flex;
+		    width: max-content; /* fit-content보다 max-content가 더 안정적입니다 */
+		    animation: scroll-left 12s linear infinite;
+		}
+
+		.marquee-item {
+		    font-size: 6rem;
+		    font-weight: 800;
+		    flex-shrink: 0;
+		    /* padding-right를 삭제하고 글자 사이의 간격은 HTML의 &nbsp;나 아래 margin으로 조절 */
+		    margin-right: 0; 
+		    display: flex;
+		    align-items: center;
+		}
+
+		@keyframes scroll-left {
+		    0% {transform: translateX(0);}
+		    100% {transform: translateX(-50%);}
+		}
+
+		.full-video{
+		    display: block;
+		    width: 100%;
+		    height: 80vh;
+		    object-fit: cover;
+		}
+	</style>
+	<title></title>
+</head>
+<body>
+	<nav>
+		<div class="flex">
+			<ul class="flex">
+				<li>
+					<a href="#main">
+						<img src="logob.svg" class="logo">
+					</a>
+				</li>
+				<li><a href="#fir">About</a></li>
+				<li><a href="#sec">Vision</a></li>
+				<li><a href="#thr">Product</a></li>
+			</ul>
+			<ul class="flex">
+			    <li><button type="button">Login</button></li>
+			    <li><button type="button">Cart</button></li>
+			</ul>
+		</div>
+	</nav>
+	<header class="" id="main">
+		<div class="marquee-wrapper">
+		<div class="marquee-group">
+		        <div class="marquee-item">Capture your Idea Capture your Idea &nbsp;</div>
+		        <div class="marquee-item">Capture your Idea Capture your Idea &nbsp;</div>
+		</div>
+		</div>
+		<video src="./bp.mov" muted autoplay loop class="full-video"></video>
+	</header>
+	<section id="fir">
+		<div class="wrap">
+			<h1 class="">드림캡쳐는 <br>세상을 바꿀 위대한 창작이<br> 일상 속 찰나의 영감에서 시작된다고 믿습니다</h1>
+		</div>		
+	</section>
+	<section id="sec">
+		<div class="wrap">
+			<p>자고 일어나면 기억나지 않는 꿈,일상 속 갑작스럽게 떠오르는 최고의 아이디어,</p>
+			<h2>스쳐가는 영감을 흘려보낸 경험이 있으신가요?</h2>
+			<p>우리는 머릿속을 스쳐 지나가는 무형의 생각들이 허공으로 흩어지는 찰나의 순간을 '캡쳐'하고,<br> 이를 눈앞의 선명한 시각적 현실로 구현해 내는 혁신적인 기기를 만듭니다. <br>
+			"Capture your idea(아이디어를 채집하다)"라는 브랜드 철학 아래, 
+			드림캡쳐는 창작자들의 빛나는 아이디어가 유실되지 않도록 보호하며,<br> 
+			막연한 상상력이 구체적인 작품까지 이어질 수 있도록 영감과 현실을 연결하는 가장 완벽한 캔버스가 되겠습니다.</p>
+		</div>
+	</section>
+	<section id="thr">
+		<div class="wrap">
+			<h2>제품 구성</h2>
+			<p></p>
+		</div>
+	</section>
+	<section class="bg-closeup" style="padding-bottom: 350px;">
+		<div class="wrap">
+			<h2 class="center-spacing">아이디어를 담는 완벽한 곡선.<br>그안에 숨겨진 혁신</h2>
+			<button type="button">더 알아보기</button>
+		</div>
+	</section>
+	<section>
+		<div class="wrap">
+			<h2>내 몸의 일부처럼. <br>고요하고 편안하게.</h2>
+			<img src="2.png">
+			<p></p>
+		</div>
+	</section>
+	<section style="background: whitesmoke;">
+		<div class="wrap">
+			<h2 class="center-spacing">생각의 파편, 완벽한 캔버스.<br>영감과 공간이 하나 되는 순간.</h2>
+			<button type="button">더 알아보기</button>
+			<img src="3.png">
+		</div>
+	</section>
+	<section class="bg-geo">
+		<div class="wrap">
+			<h2 class="font-white">선명한 영감의 구현, <br>눈앞의 실체로 마주하세요.</h2>
+		</div>
+	</section>
+	<section>
+		<div class="wrap">
+			<h2></h2>
+			<p>매끄러운 조약돌을 연상시키는 유기적인 형태의 밴드는 손목 위에 자연스럽게 스며듭니다.<br> 아름다운 외형 뒤에는 놀라운 엔지니어링이 자리잡고 있습니다.</p>
+			<img src="4.png">
+			<p class="right-spacing">자연스러운 일상 속 영감의 순간들<br>
+			일상에 방해받지 않게 부드러운 헵틱을 통해 알리고<br>
+			여러분의 아이디어를 저장합니다.</p>
+			<img src="5.png">
+		</div>
+	</section>	
+	<section>
+		<div class="wrap">
+			<h2 class="center-spacing">이용 시 유의사항</h2>
+			<p class="center-spacing">악몽 및 부정적 꿈 시각화 제한 사용자의 심리적 안정을 보호하기 위해 악몽, 트라우마, 극도의 공포를 유발하는 꿈은 <br>시스템 알고리즘에 의해 자동으로 차단되어 시각화되지 않습니다.</p>
+			<p class="center-spacing">추출된 꿈의 시각화 자료 및 수면 데이터는 개인의 흥미와 참고용으로만 활용하셔야 하며, <br>전문적인 의학적 진단이나 심리 치료 목적으로는 사용할 수 없습니다.</p>
+		</div>
+	</section>	
+	<footer class="bg-black">
+	    <div class="wrap footer-top">
+	        <!-- 왼쪽 -->
+	        <div class="left">
+	            <img src="logow.svg" class="logo">
+	            <h3>드림캡처(Dream Capture)는 세상을 바꿀 위대한 창작이<br>
+	                일상 속 찰나의 영감에서 시작된다고 믿습니다.</h3>
+	        </div>
+
+	        <!-- 오른쪽 -->
+	        <div class="right">
+	            <ul class="menu">
+	                <li><a href="#fir">About</a></li>
+	                <li><a href="#sec">Vision</a></li>
+	                <li><a href="#thr">Product</a></li>
+	            </ul>
+
+	            <h3 class="contact">
+	                TEL. 02) 970-0000<br>
+	                Seoultech Web Interaction Design
+	            </h3>
+	        </div>
+	    </div>
+
+	    <!-- 아래 라인 + 하단 -->
+	    <div class="wrap footer-bottom">
+	        <h3>대한민국</h3>
+	        <h3>©2026 DreamCapture all rights reserved.</h3>
+	    </div>
+	</footer>		
+</body>
+</html>
